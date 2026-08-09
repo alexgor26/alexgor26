@@ -25,10 +25,6 @@ Other:       SEO · i18n (20 locales) · Psychometrics
 - 💻 [PrismaTest Source](https://github.com/alexgor26/prismatest.com) — the codebase
 
 ---
-**IPIP-NEO** ([ipipneo.com](https://ipipneo.com/en)) - a free Big Five
-personality test that reports all thirty facets of the model, not just the
-five domains. Percentile norms from open datasets, 32 languages.
-Long form: [IPIP-NEO-300](https://ipipneo.com/en/ipip-neo-300).
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=alexgor26&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" />
